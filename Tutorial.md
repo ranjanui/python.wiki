@@ -2,6 +2,7 @@
 * Introduction
 * Getting started
 * Identifier
+* Variable
 
 ## Introduction
 * General-purpose interpreted, interactive, object-oriented, and high-level programming language.
@@ -48,4 +49,45 @@
     print ("Answer")
    print ("false")
 
-* **Multiline Statement**
+* **Multiline Statement** : line continuation character (\)
+  total = item_one + \
+          item_two + \
+          item_three 
+
+  statement containing [], {}, () do not need the use of line continuation character.
+  days = ['monday', 'tuesday', 'wednesday',
+          'thursday', 'friday']
+
+* **Quatation in Python** : (' '), (" "), (''' or """) 
+  triple quotes are used to span string across multiple lines
+  eg: paragraph  = """This is a paragraph. It is
+      made of multiple lines and sentences."""
+
+* **Comments** : (#) pound sign or hash
+* **Blank Lines** : blank lines ignores by interpreter
+* **Waiting for user** : 
+  input("\n\nPress the enter key to exit")
+
+* **Multiple statements on a single line** : with the help of semi colon
+  import sys; x = 'foo'; sys.stdout.write(x + '\n');
+
+* **Suites** : Multiple Statement Groups
+  a group of individual statemets which makes a single code block are called suites in python.
+  Used with if, while, def, and class requires a header line and a suite.
+  eg. 
+  if expression : 
+     suite
+  elif epression : 
+     suite
+  else : 
+    suite
+
+* **Command line argument**
+  python -h // help
+
+
+## Variable
+* Memory allocation to store value based on their types
+* Do not need explicit declaration
+* 
+  
