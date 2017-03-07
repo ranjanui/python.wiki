@@ -1,14 +1,20 @@
-# Syllabus
-* Introduction
-* Getting started
-* Identifier
-* Variable
+# Why Python?
+*  
 
 ## Introduction
-* General-purpose interpreted, interactive, object-oriented, and high-level programming language.
-* Highly readable, uses English language.
+* General-purpose, interpreted, interactive, object-oriented, and high-level programming language.
+* Highly readable uses the English language.
 * Interpreted, Interactive, Object Oriented
 * Getting python from python.org and install it, inside path variable set pat c:/python, to to terminal --> python --help
+
+# Uses of python
+* System Utilities
+* GUI (Tkinter, gtk, Qt, Window)
+* Internet Scripting
+* Imbeded Scripting
+* Database programming
+* Artificial Intelligence
+* Image Processing
 
 ## Getting Started
 * open any editor
@@ -16,6 +22,21 @@
   print ("Hello world")
 * save as helloworld.py
 * go to terminal run - python helloworld.py
+
+## Points:
+* No ending semicolon
+* No need to compile
+* input("Enter the value") // input val is string
+* int(input("enter integer")) //type casting
+* pow(2,3) //power
+* dir(__builtins__) //list of builtin function
+* help(max) //what max does
+* abs(-34)
+* len("Hello World")
+* min(), max()
+* Module - Builtin module - import math -> math.sqrt(9)
+* mySqrt = math.sqrt => mySqrt(9) // it works
+
 
 ## Identifier
 * An identifier starts with a letter A to Z or a to z or an underscore (_) followed by zero or more letters, underscores and digits (0 to 9).
@@ -90,4 +111,6 @@
 * Memory allocation to store value based on their types
 * Do not need explicit declaration
 * 
-  
+
+## Operators
+* +, -, *, /, //, **, 
