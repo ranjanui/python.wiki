@@ -51,4 +51,118 @@ sorted([5,"A","G","e",5,"Q",1,"c"])
 
 
 ### User defined function
-* 
+```
+def my_function():
+    print("something")
+    print("another thing")
+
+my_function()
+```
+
+```
+def my_function(str1, str2):
+    print("something")
+    print(str1 + " " + str2)
+
+my_function("Ranjan", "kumar")
+```
+
+```
+def my_function(name, age):
+    print("something")
+    print(name + " " + age) //not working cancatenation error
+    print(name + " " + str(age)) //will work
+    print(name, age) //will work
+
+my_function("Ranjan", 27)
+```
+
+* Default arguments
+```
+def my_function(name="somename", age="unknown"):
+    print(name, age)
+
+my_function("Ranjan")
+my_function(27)
+my_function("Ranjan", 27)
+
+//only one argument is passed then it can only be first
+```
+
+* Keyword argument
+```
+def my_function(name="somename", age="unknown"):
+    print(name, age)
+
+my_function(name="Ranjan")
+my_function(age=27)
+my_function(age=27, name="Ranjan")
+
+//only one argument is passed then it can only be first
+```
+
+* Infinite number of argument
+```
+def print_people(*people):
+    for person in people:
+        print("This person is: ", person)
+
+print_people("ranjan", "gautam", "rahul")
+```
+
+* Return value
+```
+def do_math(num1, num2):
+    return num1 + num2
+
+do_math(33, 54)
+```
+
+* conditional statement
+```
+check = True
+if check == True:
+    print("This is true")
+else:
+    print("This is false")
+```
+
+```
+check = "Hamburger"
+if check == "No HamBurger":
+    print("This is true")
+elif check == "Hamburger":
+    print("This is Hamburger")
+elif check == "Yo":
+    print("This is Yo")
+else:
+    print("working")
+```
+
+### Loops
+#### For loops
+```
+num = [2,4,6,8,12,45]
+for item in num:
+    print(item)
+```
+
+#### while loops
+```
+run = True
+current = 1
+while run:
+    if(current == 100):
+         run = False
+    else:
+         print("Myself", current)
+         current += 1
+```
+
+
+### Module
+* regex
+```
+import re
+
+```
