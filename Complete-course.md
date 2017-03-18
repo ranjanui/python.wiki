@@ -340,3 +340,62 @@ here gender is class variable and name is instance variable
 * instance var is diff for each instance
 
 
+### Inheritance
+```
+class Parent:
+
+    def print_last_name(self):
+        print ("Prasad")
+
+
+class Child(Parent):
+    def print_first_name(self):
+        print "Ranjan"
+
+ranjan = Child()
+ranjan.print_first_name()
+ranjan.print_last_name()
+```
+
+* overriding - Function with same signature in child class
+```
+class Parent:
+
+    def print_last_name(self):
+        print "Prasad"
+
+
+class Child(Parent):
+    def print_first_name(self):
+        print "Ranjan"
+
+    def print_last_name(self):
+        print "Kumar"
+
+ranjan = Child()
+ranjan.print_first_name()
+ranjan.print_last_name()
+```
+
+* **Multiple Inheritance** : 
+```
+class Mario():
+
+    def move(self):
+        print "I am moving"
+
+class Shroom():
+
+    def eat_shroom(self):
+        print "I am big"
+
+class BigMario(Mario, Shroom):
+    pass
+
+bm = BigMario()
+bm.move()
+bm.eat_shroom()
+```
+
+### Threading
+* 
