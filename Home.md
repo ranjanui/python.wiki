@@ -1,17 +1,4 @@
-# Python Resources
 
-* int(), str(), split(), bool()
-```
->>> int("3") + int("4") //7
->>> str("Hello world " + str(100)) //
->>> "Hello World".split(" ") //["Hello", "World"]
->>> "She said don't put there"
->>> 5 == 5 //True //boolean operator
->>> 5 is 5 //True
->>> 5 is not 5 //false
->>> "False" is not False //
->>> bool("False") //false
-```
 
 ### Python Version of Array -> List
 ```
