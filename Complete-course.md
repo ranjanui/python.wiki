@@ -182,5 +182,30 @@ health_calculator(bucky_data[0], bucky_data[1], bucky_data[2])
 health_calculator(*bucky_data)
 ```
 
-### Variable Scope
-* 
+### Sets
+* can not have duplicate item
+```
+grocery = {'cereal', 'milk', 'starcrunch', 'beer', 'duct tape', 'lotion', 'beer'}
+
+if 'milk' in grocery:
+    print "great"
+else:
+    print "add milk to the sets"
+```
+
+### Dictionary
+```
+classmates = {'tony':'my first friend', 'jhon': 'my college friend', 'sapna': 'my girlfriend'}
+
+print classmates['tony']
+print classmates['sapna']
+print classmates['jhon']
+
+for k, v in classmates.items():
+    print k + " " + v
+
+```
+
+### Modules
+* for separation of concern
+* separate files for each bunch of code
