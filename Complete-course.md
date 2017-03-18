@@ -209,3 +209,134 @@ for k, v in classmates.items():
 ### Modules
 * for separation of concern
 * separate files for each bunch of code
+```
+#main.py
+import tuna
+fish()
+
+#tuna.py
+def fish():
+   print "i am tuna fish"
+```
+
+#### download image from web using urllib library
+```
+import random
+import urllib.request
+
+def download_web_image(url):
+    pre = "image"
+    name = str(random.randrange(1,1000))
+    full_name = pre + name + ".jpg"
+    urllib.request.urlretrieve(url, full_name)
+    
+download_web_image("http://www.xyz.com/image.jpg")
+```
+
+#### Read/ Write File
+```
+fw = open('sample_file.csv', 'w')
+fw.write("Hello world, this is my first example for file writing\n")
+fw.write("I like chocolate")
+fw.close()
+
+fr = open('sample_file.csv', 'r')
+print(fr.read())
+fr.close()
+```
+
+### Exception Handling
+* Syntax error eg: prnit("String")
+* Exception - or value error
+```
+tuna = int(raw_input("Enter New interger"))
+# if user enter other than integer
+```
+
+```
+
+while run:
+    try:
+        number = int(raw_input("Whats your faviorute number?"))
+        print (18/number)
+        break
+    except ValueError:
+        print("Make sure you are enter a number")
+
+    except ZeroDivisionError:
+        print("Don't pick a zero value")
+    
+    except: #hide every error
+       print("don't do that")
+
+    finally:
+       print("Execute this no matter what")
+```
+
+### Classes and Object
+```
+class Enemy:
+
+    life = 3
+
+    def attack(self):
+        print "Ouch! it's hurt"
+        self.life -= 1
+
+    def checkLife(self):
+        if self.life <= 0:
+            print 'I am dead'
+        else:
+            print str(self.life) + " left."
+
+enemy1 = Enemy()
+enemy2 = Enemy()
+enemy1.attack()
+enemy1.checkLife()
+enemy1.attack()
+enemy1.checkLife()
+enemy1.attack()
+enemy1.checkLife()
+enemy2.checkLife()
+
+print type(enemy1)
+```
+
+* init function - automatically run when class instantiated
+```
+class Enemy:
+
+    life = 3
+
+    def __init__(self, x):
+        self.energy = x
+        print "init runs"
+
+    def get_energy(self):
+        print self.energy
+
+
+bucky = Enemy(30)
+bucky.get_energy()
+```
+
+* class variable vs Instance variable
+```
+class Girl:
+
+    gender = 'female'
+
+    def __init__(self, name):
+        self.name = name
+
+    def girlIntro(self):
+        print "Hey, I am " + self.name + " and i am a "+ self.gender
+
+soni = Girl("Somi")
+soni.girlIntro();
+```
+here gender is class variable and name is instance variable
+* class variable is used for default value to class
+* instance var is diff for each instance
+
+
