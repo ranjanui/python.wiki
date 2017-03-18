@@ -82,4 +82,105 @@ else:
 ```
 
 ### Loop
-#### for
+
+#### For loop
+```
+arr = [1,3,4,6,7,8]
+for item in arr:
+   print (item)
+```
+
+#### Range and while loop
+```
+for x in range(10): #start 0 to 10
+    print(x)
+
+for x in range(5, 10): # start 5 to 10
+    print(x)
+
+for x in range(5, 30, 2): # start 5 to 10, increment by 2
+    print(x)
+```
+
+### Break, continue and comment
+```
+magicNumber = 26
+# Magic number: this is example of comment
+for item in range(100):
+    if(item is magicNumber):
+        print(item)
+```
+* single line comment using #commment
+* Multiline comment
+```
+'''
+this is multiline comment
+'''
+```
+
+* if we want to print different type of data togather use comma instead of +
+
+
+### Function
+```
+def sampleFunction():
+    print("This is sample function")
+
+sampleFunction()
+```
+
+```
+#return statement
+def add(a, b):
+   return a + b
+
+add(4, 6)
+```
+
+```
+#default argument
+def get_gender(sex:'unknown'):
+   if(sex is 'f'):
+      sex = 'female'
+   elif(sex is 'm'):
+      sex = 'male'
+   print(sex)
+
+get_gender('m')
+get_gender('f')
+get_gender()
+```
+
+```
+# keyword argument
+def dumb_sentence(name="ranjan", action="coding", item="python"):
+   print name, action, item
+
+dumb_sentence("sally", "fart", "gently")
+dumb_sentence()
+dumb_sentence(item="egg", action="eating", name="gautam")
+```
+
+```
+# variable number of argument
+
+def myFun(*args):
+    for n in args:
+        print n
+
+myFun(1,2,3,0,2,4)
+```
+
+```
+# unpacking data
+def health_calculator(age, apple_ate, ctag_smoke):
+   answer = (100-age) + (apple_ate * 3.5) - (ctag_smoke * 2)
+
+bucky_data = [28, 1, 2]
+health_calculator(bucky_data[0], bucky_data[1], bucky_data[2])
+# another way
+health_calculator(*bucky_data)
+```
+
+### Variable Scope
+* 
