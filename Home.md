@@ -118,7 +118,7 @@ def do_math(num1, num2):
 do_math(33, 54)
 ```
 
-* conditional statement
+### conditional statement
 ```
 check = True
 if check == True:
@@ -161,8 +161,22 @@ while run:
 
 
 ### Module
-* regex
+* regex - not a part of specific to python
 ```
 import re
 
+string = "'Hey There', are you still funny."
+print (string)
+
+new = re.sub('[A-Z]', '', string);
+print (new)
+
 ```
+* some rules: 
+- re.sub('[A-Z]', '', string)
+- re.sub('[a-z]', '', string)
+- re.sub('[A-Za-z]', '', string)
+- re.sub('[.,\']', '', string) - remove . , '
+- re.sub('[.,\'A-Za-z]', '', string) - only space left
+- re.sub('[.,\'A-Za-z+" "]', '', string) - remove empty space
+- re.sub('[^0-9]', '', string) - only other than numbers
