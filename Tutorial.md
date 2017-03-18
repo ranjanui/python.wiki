@@ -1,5 +1,40 @@
-# Why Python?
-*  
+# Why Python
+* Scripting Language, code interpreted and executed
+* Good error Handling
+* Test code out as you type it
+* Free
+* Slower execution than compiled languages like c, c++, Fortran
+
+* **Python include packages that offers following feature**
+* Fast Matrx and scientific computation - NumPy & SciPy
+* Powerful GUI tools - wxPython pyQt
+* Powerful plotting package - MatPlotLib, chaco
+* 3D visualization - Mayavi
+* Access to beamlines (EPICS) control (ca utils or PyEPICS)
+
+### Variables in Python
+* length of var name does not have limit
+* no declaration needed
+* Strongly typed language
+* python2 -> print "string", python3 -> print("string")
+* you check type
+```
+my = 4
+type(my) <type 'int'>
+```
+
+* int(), str(), split(), bool()
+```
+>>> int("3") + int("4") //7
+>>> str("Hello world " + str(100)) //
+>>> "Hello World".split(" ") //["Hello", "World"]
+>>> "She said don't put there"
+>>> 5 == 5 //True //boolean operator
+>>> 5 is 5 //True
+>>> 5 is not 5 //false
+>>> "False" is not False //
+>>> bool("False") //false
+``` 
 
 ## Introduction
 * General-purpose, interpreted, interactive, object-oriented, and high-level programming language.
